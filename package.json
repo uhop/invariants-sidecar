@@ -43,7 +43,7 @@
   },
   "homepage": "https://github.com/uhop/invariants-sidecar#readme",
   "devDependencies": {
-    "fast-check": "^4.11.0",
+    "fast-check": "^5.0.1",
     "nano-binary-search": "^1.2.0",
     "prettier": "^3.10.2",
     "tape-six": "^1.18.1",
